@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>חידון טריוויה</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="cursor-flare"></div>
+
+    <main class="arena">
+      <header class="arena-header">
+        <div class="brand-lockup">
+          <span class="brand-glyph" aria-hidden="true">
+            <i></i><i></i><i></i><i></i>
+          </span>
+          <div>
+            <span class="brand-overline">LIVE INTELLIGENCE</span>
+            <strong>NEURAL//QUIZ</strong>
+          </div>
+        </div>
+
+        <div class="network-state">
+          <div class="network-bars" aria-hidden="true">
+            <i></i><i></i><i></i><i></i>
+          </div>
+          <div>
+            <span>CONNECTION</span>
+            <strong id="status">INITIALIZING</strong>
+          </div>
+        </div>
+      </header>
+
+      <section class="arena-body">
+        <aside class="data-rail">
+          <span class="rail-code">Q_01</span>
+          <div class="rail-track"><i></i></div>
+          <span class="rail-code">LIVE</span>
+        </aside>
+
+        <div class="arena-content">
+          <section id="question-section" class="question-interface" hidden>
+            <div class="question-toolbar">
+              <div class="challenge-label">
+                <span class="live-pulse"></span>
+                CHALLENGE ACTIVE
+              </div>
+
+              <div id="timer" class="time-module">
+                <svg viewBox="0 0 104 104" aria-hidden="true">
+                  <circle class="time-track" cx="52" cy="52" r="47"></circle>
+                  <circle id="time-progress" class="time-progress" cx="52" cy="52" r="47"></circle>
+                </svg>
+                <div class="time-value">
+                  <strong id="timer-number">10</strong>
+                  <span>SEC</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="question-frame">
+              <div class="question-corner top"></div>
+              <div class="question-corner bottom"></div>
+              <span class="question-origin">QUERY / 001</span>
+              <h1 id="question"></h1>
+            </div>
+
+            <div id="answers" class="answer-console"></div>
+          </section>
+
+          <section id="waiting" class="waiting-interface">
+            <div class="core-loader" aria-hidden="true">
+              <span class="core-ring ring-one"></span>
+              <span class="core-ring ring-two"></span>
+              <span class="core-center"></span>
+            </div>
+            <span class="waiting-code">SYNCING DATASTREAM</span>
+            <h2>מבצע איתור השאלה הבאה</h2>
+          </section>
+
+          <footer class="result-console">
+            <p id="feedback"></p>
+            <p id="winner"></p>
+            <p id="result"></p>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/script.js"></script>
+  </body>
+</html>
